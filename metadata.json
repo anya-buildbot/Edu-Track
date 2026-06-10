@@ -1,0 +1,6 @@
+{
+  "name": "School Manager",
+  "description": "Comprehensive school tracking system featuring real-time attendance alerts, secure daily teacher assignments, and deep multi-term analytics dashboards powered by Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
